@@ -1,0 +1,1185 @@
+.main-nav.main-two-nav nav .navbar-nav .nav-item.logo {
+  padding-left: 0;
+  padding-right: 110px;
+}
+.main-nav.main-two-nav nav .navbar-nav .nav-item .dropdown-menu .nav-item .dropdown-menu {
+  right: auto;
+  left: -100%;
+}
+.main-nav nav .navbar-nav .nav-item {
+  margin-right: 0;
+  margin-left: 30px;
+  padding-right: 0;
+  padding-left: 20px;
+}
+.main-nav nav .navbar-nav .nav-item:last-child {
+  margin-left: 0;
+  padding-left: 0;
+}
+.main-nav nav .navbar-nav .nav-item .nav-link i {
+  right: auto;
+  left: -17px;
+}
+.main-nav nav .navbar-nav .nav-item .dropdown-menu {
+  left: auto;
+  right: 0;
+}
+.main-nav nav .navbar-nav .nav-item .dropdown-menu .nav-item {
+  margin-left: 0;
+  padding-left: 0;
+}
+.main-nav nav .navbar-nav .nav-item .dropdown-menu .nav-item .nav-link i {
+  right: auto;
+  left: 20px;
+}
+.main-nav nav .navbar-nav .nav-item .dropdown-menu .nav-item .dropdown-menu {
+  left: auto;
+  right: -100%;
+}
+.main-nav .others-option-vg {
+  margin-left: 0;
+  margin-right: 38px;
+}
+.main-nav .others-option-vg .option-item .shapping-bag {
+  margin: 0 25px 0px 40px;
+}
+
+.search-overlay.search-popup {
+  right: auto;
+  left: 0;
+}
+.search-overlay.search-popup .search-form .search-button {
+  right: auto;
+  left: 30px;
+}
+
+.banner-area .container-fluid {
+  padding-left: 0;
+  padding-right: 50px;
+}
+.banner-area .banner-shape-5 {
+  right: auto;
+  left: 0;
+}
+.banner-area .banner-shape-2 {
+  left: auto;
+  right: 0;
+}
+
+.single-banner-image {
+  text-align: left;
+}
+
+.banner-two-content ul li {
+  margin-right: 0;
+  margin-left: 20px;
+}
+.banner-two-content ul li:last-child {
+  margin-left: 0;
+}
+
+.single-features-card .features-img .features-img-2 {
+  left: auto;
+  right: 0px;
+}
+.single-features-card .features-shape {
+  right: auto;
+  left: 0;
+}
+
+.section-title.left-title {
+  text-align: right;
+}
+
+.about-area .about-shape-2 {
+  right: 0;
+  left: 18%;
+}
+.about-area .about-shape-1 {
+  left: 0;
+  right: -10px;
+}
+.about-area .about-shape-3 {
+  right: auto;
+  left: 30px;
+}
+
+.single-about-content .speciallst-card h3 {
+  padding-left: 0;
+  padding-right: 65px;
+}
+.single-about-content .speciallst-card h3 img {
+  left: auto;
+  right: 0;
+}
+.single-about-content ul li {
+  padding-left: 0;
+  padding-right: 30px;
+}
+.single-about-content ul li i {
+  left: auto;
+  right: 0;
+  transform: translateY(-50%) rotate(180deg);
+}
+
+.menu-tabs .menu-view-btn {
+  right: auto;
+  left: 0;
+}
+.menu-tabs .nav.nav-tabs .nav-item {
+  margin-right: 0;
+  margin-left: 16px;
+}
+.menu-tabs .nav.nav-tabs .nav-item:last-child {
+  margin-left: 0;
+}
+
+.odometer-area .col-lg-10 .col-lg-3:nth-child(1) .fun-odometer {
+  padding-left: 0;
+  padding-right: 75px;
+}
+.odometer-area .col-lg-10 .col-lg-3:nth-child(2) .fun-odometer {
+  padding-left: 0;
+  padding-right: 75px;
+}
+.odometer-area .col-lg-10 .col-lg-3:nth-child(3) .fun-odometer {
+  padding-right: 85px;
+  padding-left: 0;
+}
+.odometer-area .col-lg-10 .col-lg-3:nth-child(4) .fun-odometer {
+  padding-right: 95px;
+  padding-left: 0;
+}
+
+.testimonials-img {
+  margin-left: 0;
+  margin-right: -24px;
+}
+
+.testimonials-card .testimonials-text {
+  padding: 9px 105px 9px 10px;
+}
+.testimonials-card .testimonials-text img {
+  left: auto;
+  right: 0;
+}
+.testimonials-card .testimonials-text .testimonials-shape-1 {
+  right: auto;
+  left: 0;
+}
+
+.testimonials-slider.owl-theme .owl-nav {
+  left: auto;
+  right: 0;
+}
+
+.single-portfolio-item .portfolio-card .portfolio-icon a::after {
+  left: 5px;
+  right: auto;
+}
+
+.form-group .form-control {
+  text-align: right;
+}
+
+.visit-images .visit-shape-2 {
+  right: 40%;
+}
+
+.restaurant-area .section-title .menu-view-btn {
+  right: auto;
+  left: 0;
+}
+
+.single-location-content {
+  padding-right: 0;
+  padding-left: 30px;
+}
+.single-location-content .location-list ul li {
+  padding-left: 0;
+  padding-right: 30px;
+}
+.single-location-content .location-list ul li i {
+  left: auto;
+  right: 0;
+}
+
+.location-map .location-text span {
+  left: auto;
+  right: 35px;
+}
+.location-map .location-text p::after {
+  left: auto;
+  right: 20px;
+}
+.location-map .location-text.location-5 {
+  right: 30%;
+  left: auto;
+}
+
+.single-blog-card .single-blog-content ul li {
+  margin-right: 0;
+  margin-left: 25px;
+}
+.single-blog-card .single-blog-content ul li:last-child {
+  margin-left: 0;
+}
+.single-blog-card .single-blog-content ul li::after {
+  right: auto;
+  left: -14px;
+}
+.single-blog-card .blog-img .blog-time {
+  left: auto;
+  right: 0;
+}
+.single-blog-card .blog-img .blog-time span {
+  border-radius: 20px 0px 0px 20px;
+}
+
+.footer-widget-area .col-lg-3:nth-child(2) {
+  padding-left: 0;
+  padding-right: 80px;
+}
+.footer-widget-area .col-lg-3:nth-child(3) {
+  left: auto;
+  right: -40px;
+}
+.footer-widget-area .col-lg-3:nth-child(4) {
+  left: auto;
+  right: 40px;
+}
+
+.footer-widget .footer-list li {
+  padding-left: 0;
+  padding-right: 25px;
+}
+.footer-widget .footer-list li i {
+  left: auto;
+  right: 0;
+  transform: translateY(-50%) rotate(88deg);
+}
+.footer-widget .footer-widget-list li {
+  margin-right: 0;
+  margin-left: 5px;
+}
+.footer-widget.footer-services .footer-list {
+  padding-left: 0;
+  padding-right: 0;
+}
+.footer-widget.footer-services .footer-list li {
+  padding-right: 0;
+}
+.footer-widget.footer-services .footer-list li span {
+  right: auto;
+  left: 0;
+}
+.footer-widget .footer-item {
+  padding: 8px 55px 10px 10px;
+}
+.footer-widget .footer-item i {
+  left: auto;
+  right: 0;
+}
+.footer-widget .footer-item:last-child {
+  padding: 0px 55px 10px 10px;
+}
+
+.go-top.active {
+  right: auto;
+  left: 3%;
+}
+
+.switch-theme-mode {
+  left: auto;
+  right: 32px;
+}
+
+.banner-two-area .container-fluid {
+  padding-left: 0;
+  padding-right: 50px;
+}
+
+.single-banner-two-image {
+  text-align: left;
+  padding-left: 0;
+  padding-right: 160px;
+}
+.single-banner-two-image .banner-two-image {
+  left: auto;
+  right: 0;
+}
+.single-banner-two-image .banner-two-dark {
+  left: auto;
+  right: 0;
+}
+.single-banner-two-image .banner-two-shape-1 {
+  left: auto;
+  right: -83px;
+}
+.single-banner-two-image .banner-two-shape-2 {
+  left: auto;
+  right: -65px;
+}
+
+.single-about-two-img {
+  padding-right: 0;
+  padding-left: 10px;
+}
+.single-about-two-img .about-two-logo {
+  left: auto;
+  right: 7px;
+}
+
+.single-about-two-content .about-natural {
+  padding: 21px 90px 45px 10px;
+}
+.single-about-two-content .about-natural .natural-img {
+  left: auto;
+  right: 0;
+}
+.single-about-two-content .about-natural.about-natural-two {
+  padding: 21px 90px 21px 10px;
+}
+
+.portfolio-two-slider.owl-theme .owl-nav {
+  right: auto;
+  left: 0;
+}
+
+.special-menu-tabs .nav.nav-tabs .nav-item {
+  margin-right: 0;
+  margin-left: 20px;
+}
+.special-menu-tabs .nav.nav-tabs .nav-item:last-child {
+  margin-left: 0;
+}
+
+.single-special-menu-content .special-card .special-menu-number {
+  text-align: left;
+}
+
+.single-visit-two-form {
+  padding: 42px 60px 42px 35px;
+}
+.single-visit-two-form.booking-table-form {
+  padding: 42px 35px 42px 60px;
+}
+
+.faqs-img {
+  padding-right: 0;
+  padding-left: 74px;
+}
+.faqs-img .faqs-img-two {
+  right: auto;
+  left: 0;
+}
+
+.widget_search form .search-field {
+  padding: 16px 15px 15px 65px;
+}
+.widget_search form button {
+  right: auto;
+  left: 0;
+}
+
+.menu-details .single-menu-details-contant .shop-star li span {
+  left: 0;
+  right: 20px;
+}
+.menu-details .single-menu-details-contant .quantity-list li {
+  margin-right: 0;
+  margin-left: 20px;
+}
+.menu-details .single-menu-details-contant .quantity-list li:last-child {
+  margin-left: 0;
+}
+
+.faqs-buy-btn {
+  text-align: left;
+}
+
+.faqs-buy-one-area .faqs-buy-shape-2 {
+  left: auto;
+  right: 4%;
+}
+.faqs-buy-one-area .faqs-buy-shape-1 {
+  right: auto;
+  left: 0;
+}
+
+.top-grade-slider.owl-theme .owl-nav {
+  right: auto;
+  left: -163px;
+}
+
+.top-grade-right-content {
+  padding-left: 0;
+  padding-right: 20px;
+}
+
+.restaurant-two-area .section-title .menu-view-btn {
+  right: auto;
+  left: 0;
+}
+
+.testimonials-two-card .testimonials-client-inform .client-icon {
+  right: auto;
+  left: 0;
+}
+
+.blog-two-slider.owl-theme .owl-nav {
+  right: auto;
+  left: 0;
+}
+
+.blog-card-two-content .blog-two-img .blog-time {
+  left: auto;
+  right: -30px;
+}
+.blog-card-two-content .blog-two-img .blog-time span {
+  border-radius: 20px 0px 0px 20px;
+}
+.blog-card-two-content .single-blog-content ul li {
+  margin-right: 0;
+  margin-left: 25px;
+}
+.blog-card-two-content .single-blog-content ul li:last-child {
+  margin-left: 0;
+}
+.blog-card-two-content .single-blog-content ul li::after {
+  right: auto;
+  left: -14px;
+}
+
+.about-us-three-content .section-title {
+  margin-right: 0;
+}
+
+.about-odometer-content {
+  margin-left: auto;
+}
+.about-odometer-content .about-odometer::after {
+  right: auto;
+  left: 0;
+}
+
+.about-style-three-area .col-lg-6 .about-odometer-content .col-lg-4:nth-child(3) {
+  padding-left: 0;
+  padding-right: 55px;
+}
+.about-style-three-area .col-lg-6 .about-odometer-content .col-lg-4:nth-child(2) {
+  padding-left: 0;
+  padding-right: 40px;
+}
+.about-style-three-area .col-lg-6 .about-odometer-content .col-lg-4:nth-child(2) .about-odometer::after {
+  right: auto;
+  left: -8px;
+}
+
+.single-discover-card p {
+  padding-right: 0;
+  padding-left: 20px;
+}
+.single-discover-card.services-card .services-shape {
+  left: auto;
+  right: 40px;
+}
+.single-discover-card.services-card .services-shape-2 {
+  right: auto;
+  left: 50px;
+}
+.single-discover-card.services-card-page .services-shape {
+  left: auto;
+  right: 40px;
+}
+.single-discover-card.services-card-page .services-shape-2 {
+  right: auto;
+  left: 50px;
+}
+
+.menu-three-area .menu-three-shape-1 {
+  right: auto;
+  left: 0;
+}
+.menu-three-area .menu-three-shape-2 {
+  left: auto;
+  right: 8%;
+  bottom: 10%;
+}
+
+.menu-three-images {
+  margin-right: 0;
+  margin-left: 70px;
+}
+
+.portfolio-three-slider.owl-theme .owl-nav {
+  right: auto;
+  left: 180px;
+}
+
+.team-restaurant-area .section-title .menu-view-btn {
+  right: auto;
+  left: 0;
+}
+
+.single-team-restaurant-card .restaurant-content {
+  margin-left: 0;
+  margin-right: 135px;
+}
+.single-team-restaurant-card .team-restaurant-img .team-restaurant-list-icon {
+  left: auto;
+  right: 25px;
+}
+
+.page-banner-content ul li {
+  margin-right: 0;
+  margin-left: 25px;
+}
+.page-banner-content ul li:last-child {
+  margin-left: 0;
+}
+.page-banner-content ul li::after {
+  right: auto;
+  left: -12.5px;
+}
+
+.category-content .details-list li i {
+  right: auto;
+  left: 20px;
+}
+
+.shop-single-tab .tab.top-selling-tab .tabs li {
+  margin-right: 0;
+  margin-left: 30px;
+}
+
+.blog-details-from .single-comment .single-shop-details-contant {
+  padding-left: 0;
+  padding-right: 120px;
+}
+.blog-details-from .single-comment .single-shop-details-contant img {
+  left: auto;
+  right: 0;
+}
+.blog-details-from .single-comment .single-shop-details-contant .reply-btn {
+  right: auto;
+  left: 10px;
+}
+.blog-details-from .single-comment .single-menus-list ul {
+  padding-left: 0;
+  padding-right: 0;
+}
+.blog-details-from .details-from .form-control {
+  text-align: right;
+}
+
+.widget-area {
+  margin-left: 0;
+  margin-right: 30px;
+}
+
+.widget-area .widget_ruzo_posts_thumb .item .thumb {
+  float: right;
+  margin-right: 0;
+  margin-left: 15px;
+}
+
+.my-account-form .my-account-text {
+  text-align: left;
+}
+
+.coming-soon-contant .newsletter-form .form-control {
+  text-align: right;
+}
+.coming-soon-contant .newsletter-form .default-btn {
+  right: auto;
+  left: 66px;
+}
+
+.single-portfolio-details-content ul li {
+  padding-left: 0;
+  padding-right: 30px;
+}
+.single-portfolio-details-content ul li span {
+  left: auto;
+  right: 1px;
+}
+.single-portfolio-details-content .d-flex .portfolio-details-list ul li {
+  margin-right: 0;
+  padding-right: 0;
+  margin-left: 10px;
+}
+.single-portfolio-details-content .d-flex .portfolio-details-list ul li:last-child {
+  margin-left: 0;
+}
+.single-portfolio-details-content .d-flex .portfolio-details-list-two ul li {
+  padding-right: 0;
+  margin-right: 0;
+  margin-left: 10px;
+}
+.single-portfolio-details-content .d-flex .portfolio-details-list-two ul li:last-child {
+  margin-left: 0;
+}
+
+.showing .showingdowen-form .widget_search .search-form .default-btn {
+  right: auto;
+  left: 4px;
+}
+
+.menu-details .menu-details-img {
+  margin-right: 0;
+  margin-left: 30px;
+}
+.menu-details.shop-single-details .single-menu-details-contant .quantity-list li p {
+  margin-right: 0;
+  margin-left: 10px;
+}
+.menu-details.shop-single-details .single-menu-details-contant .quantity-list li .pass-quantity .input-counter .plus-btn {
+  left: auto;
+  right: 13px;
+}
+.menu-details.shop-single-details .single-menu-details-contant .quantity-list li .pass-quantity .input-counter input {
+  left: auto;
+  right: 8px;
+}
+.menu-details.shop-single-details .single-menu-details-contant .quantity-list li .pass-quantity .input-counter .minus-btn {
+  left: auto;
+  right: 5px;
+}
+
+.table-responsive .table.table-bordered thead tr th {
+  text-align: right;
+}
+.table-responsive .table.table-bordered tbody tr th {
+  text-align: right;
+}
+.table-responsive .table.table-bordered tbody .cart-text {
+  padding-left: 0;
+  padding-right: 5%;
+}
+
+.coupon-code .bottom {
+  text-align: left;
+}
+.coupon-code .coupon .coupon-group-form .default-btn {
+  right: auto;
+  left: 5px;
+}
+
+.checkout-from .payment-method p {
+  padding-left: 0;
+  padding-right: 25px;
+}
+.checkout-from .payment-method p [type=radio]:checked + label::after {
+  left: auto;
+  right: 0;
+}
+.checkout-from .payment-method p [type=radio]:checked + label::before {
+  left: auto;
+  right: 3px;
+}
+.checkout-from .payment-method p [type=radio]:not(:checked) + label::before {
+  left: auto;
+  right: 0;
+}
+
+.single-checkout-cart .table-responsive .table.table-bordered thead tr th {
+  text-align: right !important;
+}
+.single-checkout-cart .table-responsive .table.table-bordered tbody tr th {
+  text-align: right !important;
+}
+
+.bg-albastor .bill-details .bill-item-wrap .payment-box .payment-method p {
+  padding-right: 25px;
+  padding-left: 0;
+}
+.bg-albastor .bill-details .bill-item-wrap .payment-box .payment-method p [type=radio]:checked + label::after {
+  left: auto;
+  right: 0;
+}
+.bg-albastor .bill-details .bill-item-wrap .payment-box .payment-method p [type=radio]:checked + label::before {
+  left: auto;
+  right: 3px;
+}
+.bg-albastor .bill-details .bill-item-wrap .payment-box .payment-method p [type=radio]:not(:checked) + label::before {
+  left: auto;
+  right: 0;
+}
+
+.blog-categories ul li {
+  padding-left: 0;
+  padding-right: 25px;
+}
+.blog-categories ul li img {
+  left: auto;
+  right: 0;
+}
+
+.blog-tags ul li {
+  margin-right: 0;
+  margin-left: 7px;
+}
+
+.widget_ruzo_posts_thumb .item .thumb {
+  float: right;
+  margin-right: 0;
+  margin-left: 15px;
+}
+
+.footer-widget-area {
+  overflow: hidden;
+}
+
+.single-blog-details-content .blog-details-img .blog-time {
+  left: auto;
+  right: 0;
+}
+.single-blog-details-content .blog-details-img .blog-time span {
+  border-radius: 20px 0px 0px 20px;
+}
+.single-blog-details-content .blog-details-content ul li {
+  margin-right: 0;
+  margin-left: 25px;
+}
+.single-blog-details-content .blog-details-content ul li::after {
+  right: auto;
+  left: -16px;
+}
+.single-blog-details-content .blog-details-card img {
+  right: auto;
+  left: 35px;
+}
+.single-blog-details-content ul li {
+  padding-left: 0;
+  padding-right: 30px;
+}
+.single-blog-details-content ul li span {
+  left: auto;
+  right: 0;
+}
+.single-blog-details-content .d-flex .portfolio-details-list ul li {
+  padding-right: 0;
+  margin-right: 0;
+  margin-left: 10px;
+}
+.single-blog-details-content .d-flex .portfolio-details-list ul li:last-child {
+  margin-left: 0;
+}
+.single-blog-details-content .d-flex .portfolio-details-list-two ul li {
+  margin-right: 0;
+  margin-left: 10px;
+  padding-right: 0;
+}
+.single-blog-details-content .d-flex .portfolio-details-list-two ul li:last-child {
+  margin-left: 0;
+}
+.single-blog-details-content .blog-details-form .details-from .form-control {
+  text-align: right;
+}
+
+.contact-form-content {
+  padding-left: 0;
+  padding-right: 35px;
+}
+.contact-form-content .contact-widget .contact-item {
+  padding-left: 0;
+  padding-right: 55px;
+}
+.contact-form-content .contact-widget .contact-item i {
+  left: auto;
+  right: 0;
+}
+
+.datepicker.datepicker-dropdown.dropdown-menu.datepicker-orient-left.datepicker-orient-bottom {
+  left: auto !important;
+  right: 363.5px;
+}
+
+.pag-banner-area .page-banner-shape {
+  left: auto;
+  right: 0;
+}
+.pag-banner-area::after {
+  background: linear-gradient(295deg, #F4F1EE 0.91%, rgba(255, 255, 255, 0.08) 47.45%);
+}
+
+.submenu-left-content {
+  text-align: left !important;
+}
+.submenu-left-content ul li {
+  padding-left: 0;
+  padding-right: 28px;
+  margin-right: 0;
+  margin-left: 31px;
+}
+.submenu-left-content ul li:last-child {
+  margin-left: 0;
+}
+.submenu-left-content ul li img {
+  left: auto;
+  right: 0;
+}
+.submenu-left-content ul li::after {
+  right: auto;
+  left: -18px;
+}
+
+.submenu-right-content {
+  text-align: right !important;
+}
+.submenu-right-content ul li::after {
+  right: auto;
+  left: -10px;
+}
+
+/*========================================
+Ruzo RTL Responsive Css
+=========================================*/
+@media only screen and (max-width: 767px) {
+  .mean-container .meanmenu-reveal {
+    padding: 0;
+    color: #009286;
+    top: -15px;
+    right: auto !important;
+    left: 0 !important;
+  }
+  .mobile-nav .logo {
+    left: auto;
+    right: 0;
+  }
+  .mean-container a.meanmenu-reveal {
+    top: -30px !important;
+    right: auto !important;
+    left: 10px !important;
+  }
+  .others-option-vg {
+    right: auto;
+    left: 44px;
+  }
+  .others-option-for-responsive .dot-menu {
+    right: auto;
+    left: 55px;
+  }
+  .search-overlay.search-popup .search-form {
+    right: 73%;
+    left: auto;
+  }
+  .search-overlay.search-popup .search-form .search-button {
+    right: auto;
+    left: 20px;
+    height: 50px;
+  }
+  .footer-widget-area .col-lg-3:nth-child(2) {
+    padding-right: 10px;
+    padding-left: 10px;
+  }
+  .footer-widget-area .col-lg-3:nth-child(3) {
+    left: auto;
+    right: 0;
+  }
+  .footer-widget-area .col-lg-3:nth-child(4) {
+    left: auto;
+    right: 0;
+  }
+  .banner-area .container-fluid {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+  .odometer-area .col-lg-10 .col-lg-3:nth-child(1) .fun-odometer {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .odometer-area .col-lg-10 .col-lg-3:nth-child(2) .fun-odometer {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .odometer-area .col-lg-10 .col-lg-3:nth-child(3) .fun-odometer {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .odometer-area .col-lg-10 .col-lg-3:nth-child(4) .fun-odometer {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .single-portfolio-item .portfolio-card .portfolio-icon a::after {
+    left: 3px;
+    right: auto;
+  }
+  .mean-container .mean-nav ul li a.mean-expand {
+    text-align: left;
+  }
+  .mean-container .mean-nav ul li a {
+    text-align: right;
+  }
+  .banner-two-area .container-fluid {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+  .single-banner-two-image {
+    padding-right: 0;
+  }
+  .single-visit-two-form {
+    padding: 20px;
+  }
+  .top-grade-right-content {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .single-team-restaurant-card .restaurant-content {
+    margin-left: 0;
+    margin-right: 30px;
+  }
+  .submenu-left-content {
+    text-align: center !important;
+  }
+  .submenu-left-content ul li {
+    padding-left: 0;
+    padding-right: 20px;
+    margin-right: 0;
+    margin-left: 5px;
+  }
+  .submenu-right-content {
+    text-align: center !important;
+  }
+  .about-style-three-area .col-lg-6 .about-odometer-content .col-lg-4:nth-child(3) {
+    padding-left: 0;
+    padding-right: 20px;
+  }
+  .about-style-three-area .col-lg-6 .about-odometer-content .col-lg-4:nth-child(2) {
+    padding-left: 0;
+    padding-right: 20px;
+  }
+  .about-style-three-area .col-lg-6 .about-odometer-content .col-lg-4:nth-child(1) {
+    padding-left: 0;
+    padding-right: 20px;
+  }
+  .single-location-content {
+    padding-right: 0;
+    margin-bottom: 0;
+  }
+  .menu-three-images {
+    margin-right: 0;
+    margin-left: 0;
+    margin-top: 0;
+  }
+  .menu-three-text-content .menu-numder p {
+    font-size: 13px;
+    margin-left: 0;
+    margin-right: -15px;
+  }
+  .menu-details .menu-details-img {
+    margin-right: 0;
+    margin-left: 0;
+  }
+  .faqs-buy-btn {
+    text-align: right;
+    margin-top: 30px;
+  }
+  .widget-area {
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .widget-area .widget {
+    padding: 0;
+  }
+  .contact-form-content {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+@media only screen and (max-width: 991px) and (min-width: 768px) {
+  .mean-container .meanmenu-reveal {
+    padding: 0;
+    color: #009286;
+    top: -15px;
+    right: auto !important;
+    left: 0 !important;
+  }
+  .widget-area {
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .mobile-nav .logo {
+    left: auto;
+    right: 0;
+  }
+  .contact-form-content {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .others-option-vg {
+    right: auto;
+    left: 44px;
+  }
+  .widget-area .widget {
+    padding: 0;
+  }
+  .others-option-for-responsive .dot-menu {
+    right: auto;
+    left: 55px;
+  }
+  .menu-details .menu-details-img {
+    margin-right: 0;
+    margin-left: 0;
+  }
+  .faqs-buy-btn {
+    text-align: right;
+    margin-top: 30px;
+  }
+  .search-overlay.search-popup .search-form {
+    right: 73%;
+    left: auto;
+  }
+  .search-overlay.search-popup .search-form .search-button {
+    right: auto;
+    left: 20px;
+    height: 50px;
+  }
+  .footer-widget-area .col-lg-3:nth-child(2) {
+    padding-right: 10px;
+    padding-left: 10px;
+  }
+  .footer-widget-area .col-lg-3:nth-child(3) {
+    left: auto;
+    right: 0;
+  }
+  .footer-widget-area .col-lg-3:nth-child(4) {
+    left: auto;
+    right: 0;
+  }
+  .banner-area .container-fluid {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+  .odometer-area .col-lg-10 .col-lg-3:nth-child(1) .fun-odometer {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .odometer-area .col-lg-10 .col-lg-3:nth-child(2) .fun-odometer {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .odometer-area .col-lg-10 .col-lg-3:nth-child(3) .fun-odometer {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .odometer-area .col-lg-10 .col-lg-3:nth-child(4) .fun-odometer {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .single-portfolio-item .portfolio-card .portfolio-icon a::after {
+    left: 3px;
+    right: auto;
+  }
+  .testimonials-card .testimonials-text {
+    padding: 9px 80px 9px 10px;
+  }
+  .mean-container .mean-nav ul li a.mean-expand {
+    text-align: left;
+  }
+  .mean-container .mean-nav ul li a {
+    text-align: right;
+  }
+  .submenu-left-content ul li {
+    margin-left: 20px;
+  }
+  .banner-two-area .container-fluid {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+  .single-team-restaurant-card .restaurant-content {
+    margin-left: 0;
+    margin-right: 30px;
+  }
+  .menu-three-images {
+    margin-right: 0;
+    margin-left: 0;
+  }
+}
+@media only screen and (max-width: 1199px) and (min-width: 992px) {
+  .banner-area .container-fluid {
+    padding-left: 0;
+    padding-right: 10px;
+  }
+  .single-banner-image {
+    left: auto;
+    right: 0;
+  }
+  .footer-widget-area .col-lg-3:nth-child(2) {
+    padding-right: 35px;
+    padding-left: 10px;
+  }
+  .footer-widget-area .col-lg-3:nth-child(3) {
+    left: auto;
+    right: -35px;
+  }
+  .footer-widget-area .col-lg-3:nth-child(4) {
+    left: auto;
+    right: 0;
+  }
+  .widget-area .widget {
+    padding: 0;
+  }
+  .contact-form-content {
+    padding-left: 0;
+    padding-right: 20px;
+  }
+  .odometer-area .col-lg-10 .col-lg-3:nth-child(1) .fun-odometer {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .odometer-area .col-lg-10 .col-lg-3:nth-child(2) .fun-odometer {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .odometer-area .col-lg-10 .col-lg-3:nth-child(3) .fun-odometer {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .odometer-area .col-lg-10 .col-lg-3:nth-child(4) .fun-odometer {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .single-team-restaurant-card .restaurant-content {
+    margin-left: 0;
+    margin-right: 50px;
+  }
+  .restaurant-two-area .team-restaurant-slider.owl-theme .owl-nav {
+    margin-top: 25px !important;
+  }
+  .top-grade-slider.owl-theme .owl-nav {
+    bottom: 0;
+  }
+  .banner-two-area .container-fluid {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+  .main-nav.main-two-nav nav .navbar-nav .nav-item.logo {
+    padding-left: 0;
+    padding-right: 45px;
+  }
+  .main-nav nav .navbar-nav .nav-item {
+    margin-left: 15px;
+  }
+}
+@media only screen and (min-width: 1200px) and (max-width: 1399px) {
+  .single-banner-image {
+    position: relative;
+    left: 0;
+  }
+  .banner-two-area .container-fluid {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+  .restaurant-two-area .team-restaurant-slider.owl-theme .owl-nav {
+    margin-top: 25px !important;
+  }
+  .single-team-restaurant-card .restaurant-content {
+    margin-left: 0;
+    margin-right: 50px;
+  }
+  .widget-area .widget {
+    padding: 0;
+  }
+}/*# sourceMappingURL=rtl.css.map */
